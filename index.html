@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SACHEDA CONSTRUCTION — Entreprise de travaux publics. Construction de routes, VRD, terrassement et réseaux divers. Qualité, sécurité et délais respectés.">
+    <meta name="keywords" content="travaux publics, construction, routes, VRD, terrassement, réseaux, génie civil">
+    <title>SACHEDA CONSTRUCTION — Entreprise de Travaux Publics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============ EN-TÊTE / NAVIGATION ============ -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#accueil" class="logo" aria-label="Accueil SACHEDA Construction">
+                <span class="logo__mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" width="32" height="32">
+                        <rect x="3" y="14" width="26" height="14" rx="1" fill="currentColor"/>
+                        <path d="M3 14 L16 3 L29 14 Z" fill="currentColor" opacity="0.8"/>
+                        <rect x="13" y="20" width="6" height="8" fill="#1a1a1a"/>
+                    </svg>
+                </span>
+                <span class="logo__text">
+                    <strong>SACHEDA</strong>
+                    <small>CONSTRUCTION</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Navigation principale">
+                <button class="nav__close" id="navClose" aria-label="Fermer le menu">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </button>
+                <ul class="nav__list">
+                    <li><a href="#accueil" class="nav__link">Accueil</a></li>
+                    <li><a href="#services" class="nav__link">Services</a></li>
+                    <li><a href="#apropos" class="nav__link">À propos</a></li>
+                    <li><a href="#realisations" class="nav__link">Réalisations</a></li>
+                    <li><a href="#avantages" class="nav__link">Pourquoi nous</a></li>
+                    <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav__burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============ HÉROS ============ -->
+    <section class="hero" id="accueil">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+            <p class="hero__eyebrow reveal">Entreprise de travaux publics</p>
+            <h1 class="hero__title reveal">
+                Nous construisons les<br>
+                <span>infrastructures</span> de demain
+            </h1>
+            <p class="hero__lead reveal">
+                Routes, voiries, réseaux divers et terrassements.
+                SACHEDA CONSTRUCTION met son savoir-faire au service
+                de vos projets les plus exigeants.
+            </p>
+            <div class="hero__actions reveal">
+                <a href="#contact" class="btn btn--primary">Demander un devis</a>
+                <a href="#services" class="btn btn--ghost">Nos services</a>
+            </div>
+
+            <ul class="hero__stats reveal">
+                <li>
+                    <strong data-count="15">0</strong>
+                    <span>Années d'expérience</span>
+                </li>
+                <li>
+                    <strong data-count="240">0</strong>
+                    <span>Projets livrés</span>
+                </li>
+                <li>
+                    <strong data-count="98">0</strong>
+                    <span>% clients satisfaits</span>
+                </li>
+            </ul>
+        </div>
+        <a href="#services" class="hero__scroll" aria-label="Défiler vers le bas">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- ============ BANDEAU CONFIANCE ============ -->
+    <section class="trust">
+        <div class="container trust__inner">
+            <div class="trust__item">
+                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Sécurité garantie</span>
+            </div>
+            <div class="trust__item">
+                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Délais respectés</span>
+            </div>
+            <div class="trust__item">
+                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 2l2.5 6.5L21 9l-5 4.5L17.5 21 12 17l-5.5 4L8 13.5 3 9l6.5-.5L12 2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Qualité certifiée</span>
+            </div>
+            <div class="trust__item">
+                <svg viewBox="0 0 24 24" width="28" height="28"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8zm14 14v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <span>Équipe expérimentée</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__head reveal">
+                <p class="section__eyebrow">Nos expertises</p>
+                <h2 class="section__title">Des solutions complètes en travaux publics</h2>
+                <p class="section__intro">
+                    De l'étude de sol à la livraison, nous intervenons sur l'ensemble
+                    de vos projets d'infrastructure avec des moyens humains et matériels adaptés.
+                </p>
+            </div>
+
+            <div class="services__grid">
+                <article class="service-card reveal">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32"><path d="M3 12h18M3 12l4-4M3 12l4 4M21 6h-7a2 2 0 00-2 2v8a2 2 0 002 2h7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Construction de routes</h3>
+                    <p>Chaussées, revêtements bitumineux, pistes rurales et ouvrages d'art. Des infrastructures durables et adaptées au trafic.</p>
+                    <ul>
+                        <li>Route bitumée</li>
+                        <li>Piste rurale</li>
+                        <li>Trottoirs et accotements</li>
+                    </ul>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32"><path d="M2 20h20M5 20V8l7-5 7 5v12M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Voiries &amp; aménagement</h3>
+                    <p>Aménagement urbain complet : voiries, parkings, espaces publics et finitions paysagères au service du cadre de vie.</p>
+                    <ul>
+                        <li>Voirie urbaine</li>
+                        <li>Parking et aires publiques</li>
+                        <li>Mobilier et éclairage</li>
+                    </ul>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32"><path d="M12 2L4 7v6c0 5 3 8 8 9 5-1 8-4 8-9V7l-8-5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Terrassement</h3>
+                    <p>Déblai-remblai, nivellement, préparation de plateformes et fondations spéciales. Un travail précis avec un matériel de pointe.</p>
+                    <ul>
+                        <li>Déblai / remblai</li>
+                        <li>Plateforme industrielle</li>
+                        <li>Assainissement</li>
+                    </ul>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32"><path d="M4 4h16v4H4zM6 8v12M18 8v12M4 20h16M10 12h4M10 16h4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Réseaux divers (VRD)</h3>
+                    <p>Réalisation et raccordement de tous réseaux : eau potable, assainissement, électricité, télécommunications et éclairage public.</p>
+                    <ul>
+                        <li>Adduction d'eau</li>
+                        <li>Assainissement / drainage</li>
+                        <li>Réseaux électriques &amp; telecom</li>
+                    </ul>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v0M9 12v0M9 15v0" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Génie civil</h3>
+                    <p>Ouvrages d'art, murs de soutènement, dalts, caniveaux et ouvrages en béton armé conçus selon les normes en vigueur.</p>
+                    <ul>
+                        <li>Ouvrages d'art</li>
+                        <li>Murs de soutènement</li>
+                        <li>Béton armé</li>
+                    </ul>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-card__icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32"><path d="M9 11H5a2 2 0 00-2 2v7a2 2 0 002 2h4M9 11V5a2 2 0 012-2h2a2 2 0 012 2v6M9 11h6M15 11h4a2 2 0 012 2v7a2 2 0 01-2 2h-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Entretien &amp; maintenance</h3>
+                    <p>Entretien périodique, réparation et réhabilitation d'infrastructures existantes pour prolonger leur durée de vie.</p>
+                    <ul>
+                        <li>Réhabilitation de chaussée</li>
+                        <li>Curage &amp; drainage</li>
+                        <li>Maintenance des réseaux</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="about section section--alt" id="apropos">
+        <div class="container about__inner">
+            <div class="about__media reveal">
+                <div class="about__media-frame">
+                    <span class="about__media-tag">Depuis 2010</span>
+                </div>
+                <div class="about__badge">
+                    <strong>15+</strong>
+                    <span>ans d'expertise</span>
+                </div>
+            </div>
+            <div class="about__content reveal">
+                <p class="section__eyebrow">À propos de nous</p>
+                <h2 class="section__title">L'excellence en travaux publics, sur chaque chantier</h2>
+                <p>
+                    SACHEDA CONSTRUCTION est une entreprise spécialisée dans les travaux publics
+                    et la réalisation d'infrastructures. Forte d'une équipe qualifiée et d'un parc
+                    matériel moderne, nous accompagnons collectivités, entreprises et particuliers
+                    dans leurs projets d'aménagement et de construction.
+                </p>
+                <p>
+                    Notre engagement : livrer des ouvrages solides, conformes aux normes,
+                    dans le respect des délais et de l'environnement.
+                </p>
+
+                <ul class="about__list">
+                    <li>
+                        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+                        Ingénieurs et conducteurs de travaux expérimentés
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+                        Parc d'engins de chantier récent et entretenu
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+                        Respect strict des normes de sécurité
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+                        Approche environnementale responsable
+                    </li>
+                </ul>
+
+                <a href="#contact" class="btn btn--primary">Travaillons ensemble</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ RÉALISATIONS ============ -->
+    <section class="works section" id="realisations">
+        <div class="container">
+            <div class="section__head reveal">
+                <p class="section__eyebrow">Nos chantiers</p>
+                <h2 class="section__title">Quelques réalisations récentes</h2>
+                <p class="section__intro">
+                    Un aperçu des projets que nous avons menés à bien pour nos clients.
+                </p>
+            </div>
+
+            <div class="works__grid">
+                <article class="work-card reveal">
+                    <div class="work-card__img work-card__img--1">
+                        <span class="work-card__cat">Route</span>
+                    </div>
+                    <div class="work-card__body">
+                        <h3>Désenclavement communal</h3>
+                        <p>Construction de 12 km de route bitumée reliant deux pôles économiques.</p>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__img work-card__img--2">
+                        <span class="work-card__cat">VRD</span>
+                    </div>
+                    <div class="work-card__body">
+                        <h3>Lotissement résidentiel</h3>
+                        <p>Voirie, réseaux d'eau et d'assainissement pour 80 lots à vocation d'habitat.</p>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__img work-card__img--3">
+                        <span class="work-card__cat">Terrassement</span>
+                    </div>
+                    <div class="work-card__body">
+                        <h3>Plateforme logistique</h3>
+                        <p>Préparation d'une plateforme industrielle de 4 hectares sur terrain en pente.</p>
+                    </div>
+                </article>
+
+                <article class="work-card reveal">
+                    <div class="work-card__img work-card__img--4">
+                        <span class="work-card__cat">Génie civil</span>
+                    </div>
+                    <div class="work-card__body">
+                        <h3>Ouvrage d'art hydraulique</h3>
+                        <p>Réalisation d'un dalot de 25 m pour le franchissement d'un cours d'eau.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ POURQUOI NOUS ============ -->
+    <section class="advantages section section--dark" id="avantages">
+        <div class="container">
+            <div class="section__head section__head--light reveal">
+                <p class="section__eyebrow">Nos engagements</p>
+                <h2 class="section__title">Pourquoi choisir SACHEDA CONSTRUCTION ?</h2>
+            </div>
+
+            <div class="advantages__grid">
+                <div class="advantage reveal">
+                    <div class="advantage__num">01</div>
+                    <h3>Savoir-faire technique</h3>
+                    <p>Une maîtrise complète des corps d'état des travaux publics, de l'étude à la réception des travaux.</p>
+                </div>
+                <div class="advantage reveal">
+                    <div class="advantage__num">02</div>
+                    <h3>Moyens matériels</h3>
+                    <p>Un parc d'engins récents permettant de répondre à tous les types de chantiers, quels que soient leur taille.</p>
+                </div>
+                <div class="advantage reveal">
+                    <div class="advantage__num">03</div>
+                    <h3>Sécurité avant tout</h3>
+                    <p>Une politique sécurité stricte pour protéger nos équipes, nos clients et les usagers de vos ouvrages.</p>
+                </div>
+                <div class="advantage reveal">
+                    <div class="advantage__num">04</div>
+                    <h3>Engagement environnemental</h3>
+                    <p>Réduction des nuisances, gestion des déchets et valorisation des matériaux pour des chantiers plus propres.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+        <div class="container contact__inner">
+            <div class="contact__info reveal">
+                <p class="section__eyebrow">Contact</p>
+                <h2 class="section__title">Parlons de votre projet</h2>
+                <p class="contact__lead">
+                    Une question, un appel d'offres, une demande de devis ?
+                    Notre équipe vous répond sous 48 heures.
+                </p>
+
+                <ul class="contact__list">
+                    <li>
+                        <span class="contact__icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        </span>
+                        <div>
+                            <strong>Adresse</strong>
+                            <span>123 Avenue du Développement<br>Ville, Pays</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact__icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.81.36 1.6.7 2.34a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.74-1.27a2 2 0 012.11-.45c.74.34 1.53.57 2.34.7A2 2 0 0122 16.92z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        </span>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <span>+225 00 00 00 00 00</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact__icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="0"/><path d="M22 6l-10 7L2 6" fill="none" stroke="currentColor" stroke-width="2"/><rect x="2" y="4" width="20" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        </span>
+                        <div>
+                            <strong>Email</strong>
+                            <span>contact@sacheda-construction.com</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="contact__icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                        </span>
+                        <div>
+                            <strong>Horaires</strong>
+                            <span>Lun – Ven : 8h00 – 17h00<br>Sam : 8h00 – 12h00</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <form class="contact__form reveal" id="contactForm" novalidate>
+                <h3>Demande de devis gratuit</h3>
+                <div class="field">
+                    <label for="name">Nom complet *</label>
+                    <input type="text" id="name" name="name" required placeholder="Votre nom">
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="vous@email.com">
+                    </div>
+                    <div class="field">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+225 ...">
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="subject">Type de projet</label>
+                    <select id="subject" name="subject">
+                        <option value="">— Sélectionnez —</option>
+                        <option>Construction de route</option>
+                        <option>Voirie &amp; aménagement</option>
+                        <option>Terrassement</option>
+                        <option>Réseaux (VRD)</option>
+                        <option>Génie civil</option>
+                        <option>Entretien / maintenance</option>
+                        <option>Autre</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="message">Votre message *</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Décrivez votre projet en quelques lignes..."></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block">Envoyer ma demande</button>
+                <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta-band">
+        <div class="container cta-band__inner">
+            <div>
+                <h2>Un projet d'infrastructure en tête ?</h2>
+                <p>Obtenez un devis gratuit et personnalisé sous 48 heures.</p>
+            </div>
+            <a href="#contact" class="btn btn--light">Demander mon devis</a>
+        </div>
+    </section>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col footer__col--brand">
+                <a href="#accueil" class="logo logo--light">
+                    <span class="logo__mark" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" width="32" height="32">
+                            <rect x="3" y="14" width="26" height="14" rx="1" fill="currentColor"/>
+                            <path d="M3 14 L16 3 L29 14 Z" fill="currentColor" opacity="0.8"/>
+                            <rect x="13" y="20" width="6" height="8" fill="#1a1a1a"/>
+                        </svg>
+                    </span>
+                    <span class="logo__text">
+                        <strong>SACHEDA</strong>
+                        <small>CONSTRUCTION</small>
+                    </span>
+                </a>
+                <p>Entreprise de travaux publics spécialisée dans la construction d'infrastructures durables et de qualité.</p>
+            </div>
+
+            <div class="footer__col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#realisations">Réalisations</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Construction de routes</a></li>
+                    <li><a href="#services">Voirie &amp; aménagement</a></li>
+                    <li><a href="#services">Terrassement</a></li>
+                    <li><a href="#services">Réseaux (VRD)</a></li>
+                    <li><a href="#services">Génie civil</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4>Contact</h4>
+                <ul>
+                    <li>123 Avenue du Développement</li>
+                    <li>Ville, Pays</li>
+                    <li><a href="tel:+22500000000">+225 00 00 00 00 00</a></li>
+                    <li><a href="mailto:contact@sacheda-construction.com">contact@sacheda-construction.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner">
+                <p>&copy; <span id="year"></span> SACHEDA CONSTRUCTION. Tous droits réservés.</p>
+                <p>Construisons l'avenir, ensemble.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour haut -->
+    <button class="to-top" id="toTop" aria-label="Retour en haut">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
